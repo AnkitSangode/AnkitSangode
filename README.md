@@ -111,6 +111,10 @@ A retrieval-augmented AI application exploring context-aware responses and sourc
 
 ## 🤝 Let's Connect
 
+Open for: Freelance AI/backend builds (FastAPI, LangGraph, MCP, RAG) & remote backend engineering roles.
+
+Reach me: ankit.sangode@gmail.com
+
 - 💼 LinkedIn: [ankit-sangode-n](https://linkedin.com/in/ankit-sangode-n)
 - 🐦 X: [@AnkitSangode](https://x.com/AnkitSangode)
 - 💻 GitHub: [AnkitSangode](https://github.com/AnkitSangode)
